@@ -222,9 +222,6 @@ export default function AcademicPipelineHero() {
   const typedTextRef = useRef(null);
   const coreGlowRef = useRef(null);
   const coreBoxRef = useRef(null);
-  const chipStaticRef = useRef(null);
-  const chipDynamicRef = useRef(null);
-  const chipClonesRef = useRef(null);
   const checkToolsRef = useRef(null);
   const checkPubsRef = useRef(null);
   const barHotInnerRef = useRef(null);
@@ -475,12 +472,7 @@ export default function AcademicPipelineHero() {
         );
       }
 
-      // 4. Sequential chip work: static -> dynamic -> clones
-      toggleActiveAttr(chipStaticRef.current, phase >= 0.46 && phase <= 0.56);
-      toggleActiveAttr(chipDynamicRef.current, phase >= 0.52 && phase <= 0.62);
-      toggleActiveAttr(chipClonesRef.current, phase >= 0.58 && phase <= 0.68);
-
-      // 5. Three output wire pulses fanning out in lockstep (subtle organic stagger)
+      // 4. Three output wire pulses fanning out in lockstep (subtle organic stagger)
       movePulse(
         pathToolsRef.current,
         pulseToolsDotRef.current,
@@ -778,24 +770,13 @@ export default function AcademicPipelineHero() {
                         <span className={styles.dotLive} />
                       </div>
                       <p className={styles.coreBody}>
-                        Static &amp; Dynamic Analysis · Vulnerability Scanning
+                        Static &amp; Dynamic Analysis · Vulnerability Scanning · Clone Detection
                       </p>
                       <div className={styles.coreBadge}>
                         <ShieldCheck size={12} /> 324B+ Lines Indexed
                       </div>
                     </div>
                   </div>
-                  <span className={styles.agentChips}>
-                    <span ref={chipStaticRef} className={styles.agentChip}>
-                      static
-                    </span>
-                    <span ref={chipDynamicRef} className={styles.agentChip}>
-                      dynamic
-                    </span>
-                    <span ref={chipClonesRef} className={styles.agentChip}>
-                      clones
-                    </span>
-                  </span>
                 </motion.div>
               </div>
             </div>
@@ -840,7 +821,7 @@ export default function AcademicPipelineHero() {
                   </span>
                   <BookOpenCheck size={14} className={styles.cardIcon} />
                   <strong className={styles.cardTitle}>Publications</strong>
-                  <span className={styles.cardMeta}>Q1</span>
+                  <span className={styles.cardMeta}>Q1 JOURNAL</span>
                 </div>
                 <p className={styles.cardBody}>
                   Applied Soft Computing &amp; IEEE Security papers
@@ -865,8 +846,11 @@ export default function AcademicPipelineHero() {
                   <span className={styles.cardMeta}>IMPACT</span>
                 </div>
                 <p className={styles.cardBody}>
-                  Practical contribution to researchers, industry &amp; society
+                  Practical contribution to researchers, developers, industry, and society
                 </p>
+                <div className={styles.monoLine}>
+                  Supervision &amp; Security Platforms
+                </div>
                 <div className={styles.chart}>
                   {barHeights.map((h, i) => {
                     const isHot = i === barHeights.length - 1;
@@ -892,9 +876,6 @@ export default function AcademicPipelineHero() {
                       </motion.span>
                     );
                   })}
-                </div>
-                <div className={styles.chartCaption}>
-                  Supervision &amp; Security Platforms
                 </div>
               </FloatCard>
             </div>

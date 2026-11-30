@@ -21,7 +21,11 @@
 .wire {
   position: relative;
   height: 2px;
-  background: linear-gradient(90deg, var(--academic-line, #e2e8f0) 0%, rgba(79, 70, 229, 0.4) 50%, var(--academic-line, #e2e8f0) 100%);
+  background: linear-gradient(90deg, var(--academic-line, #e2e8f0) 0%, rgba(3, 105, 161, 0.4) 50%, var(--academic-line, #e2e8f0) 100%);
+}
+
+:global([data-theme="dark"]) .wire {
+  background: linear-gradient(90deg, var(--academic-line, #1e293b) 0%, rgba(56, 189, 248, 0.45) 50%, var(--academic-line, #1e293b) 100%);
 }
 
 .wirePulse {
@@ -31,10 +35,14 @@
   width: 10px;
   height: 10px;
   border-radius: 999px;
-  background: var(--academic-blue, #4f46e5);
-  box-shadow: 0 0 12px rgba(79, 70, 229, 0.85);
+  background: var(--academic-blue, #0369a1);
+  box-shadow: 0 0 12px rgba(3, 105, 161, 0.75);
   transform: translate(-50%, -50%);
   animation: wireTravel 7s cubic-bezier(0.45, 0.05, 0.35, 1) infinite;
+}
+
+:global([data-theme="dark"]) .wirePulse {
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.85);
 }
 
 @keyframes wireTravel {

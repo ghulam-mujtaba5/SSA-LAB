@@ -38,11 +38,11 @@
 
 :global([data-theme="dark"]) .site {
   --academic-ink: #f8fafc;
-  --academic-navy: #38bdf8;
+  --academic-navy: #0f172a;
   --academic-blue: #38bdf8;
   --academic-cyan: #38bdf8;
   --academic-paper: #090d16;
-  --academic-soft: #111827;
+  --academic-soft: #0d1424;
   --academic-line: #1e293b;
   --academic-muted: #94a3b8;
   --academic-header-bg: rgba(9, 13, 22, 0.92);
@@ -466,7 +466,7 @@
 }
 
 :global([data-theme="dark"]) .heroHighlight {
-  background: linear-gradient(135deg, #38bdf8 0%, #60a5fa 55%, #818cf8 100%);
+  background: linear-gradient(135deg, #38bdf8 0%, #60a5fa 55%, #93c5fd 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -1587,6 +1587,15 @@
   min-height: 220px;
   padding: 26px;
   background: var(--academic-paper);
+  transition: background-color 0.25s ease;
+}
+
+:global([data-theme="dark"]) .studentGrid article {
+  background: #111827;
+}
+
+:global([data-theme="dark"]) .studentGrid article:hover {
+  background: #151f32;
 }
 
 .studentGrid h3 {
@@ -1667,6 +1676,11 @@
   background: var(--academic-navy);
   color: white;
   border-radius: 8px;
+}
+
+:global([data-theme="dark"]) .opportunityPanel {
+  background: #111827;
+  border: 1px solid var(--academic-line, #1e293b);
 }
 
 .opportunityPanel .eyebrow {
@@ -2831,23 +2845,9 @@
   font-size: 0.72rem;
 }
 
-:global([data-theme="dark"]) .site {
-  --academic-ink: #edf4f7;
-  --academic-navy: #244e66;
-  --academic-blue: #78cce4;
-  --academic-paper: #171d22;
-  --academic-soft: #20282e;
-  --academic-line: #34424b;
-  --academic-muted: #abb9c1;
-}
-
-:global([data-theme="dark"]) .header {
-  background: rgba(23, 29, 34, 0.95);
-}
-
 :global([data-theme="dark"]) .hero {
   background:
-    radial-gradient(circle at 85% 14%, rgba(66, 196, 232, 0.09), transparent 28rem),
+    radial-gradient(circle at 85% 14%, rgba(56, 189, 248, 0.08), transparent 28rem),
     var(--academic-paper);
 }
 
@@ -3351,7 +3351,7 @@
 }
 
 :global([data-theme="dark"]) .impactItem strong {
-  background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+  background: linear-gradient(135deg, #38bdf8 0%, #60a5fa 60%, #93c5fd 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
