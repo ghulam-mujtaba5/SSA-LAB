@@ -268,7 +268,7 @@ function MyApp({ Component, pageProps, session }) {
               window.dataLayer = window.dataLayer || [];
               function gtag(){dataLayer.push(arguments);}
               gtag('consent', 'default', {
-                analytics_storage: '${cookiesAccepted ? "granted" : "denied"}',
+                analytics_storage: (typeof window !== 'undefined' && localStorage.getItem('cookie_consent') === 'declined') ? 'denied' : 'granted',
                 ad_storage: 'denied',
               });
               gtag('js', new Date());
